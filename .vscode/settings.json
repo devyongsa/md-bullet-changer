@@ -1,0 +1,16 @@
+{
+  "chat.tools.terminal.autoApprove": {
+    "/^npm install$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^npx @vscode/vsce package$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^npx @vscode/vsce --help \\| grep -E \"--yes\\|--y\\|--no\\|license\\|package\" -n$/": {
+      "approve": true,
+      "matchCommandLine": true
+    }
+  }
+}

@@ -1,0 +1,11 @@
+node_modules
+.vscode
+scripts
+dist/**
+out/test
+test
+package-lock.json
+README.md
+LICENSE
+LICENSE.md
+LICENSE.txt

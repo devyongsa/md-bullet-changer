@@ -1,0 +1,48 @@
+{
+  "name": "md-bullet-changer",
+  "displayName": "Markdown Bullet Changer",
+  "description": "Convert markdown bullet markers between * and -",
+  "version": "0.0.1",
+  "icon": "icon.png",
+  "publisher": "devyongsa",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/devyongsa/md-bullet-changer.git"
+  },
+  "engines": {
+    "vscode": "^1.92.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:md-bullet-changer.convertToDash",
+    "onCommand:md-bullet-changer.convertToAsterisk"
+  ],
+  "main": "./out/src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "md-bullet-changer.convertToDash",
+        "title": "Markdown: Convert bullet markers * -> -"
+      },
+      {
+        "command": "md-bullet-changer.convertToAsterisk",
+        "title": "Markdown: Convert bullet markers - -> *"
+      }
+    ]
+  },
+  "scripts": {
+    "build:vsix": "node -e \"require('node:fs').mkdirSync('dist', { recursive: true })\" && vsce package --skip-license --allow-missing-repository --no-rewrite-relative-links --out dist",
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test": "npm run compile && node --test out/test/bulletConverter.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.10",
+    "@types/vscode": "^1.92.0",
+    "@vscode/vsce": "^2.0.0",
+    "typescript": "^5.6.3"
+  }
+}
