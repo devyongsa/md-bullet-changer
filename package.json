@@ -2,9 +2,10 @@
   "name": "md-bullet-changer",
   "displayName": "Markdown Bullet Changer",
   "description": "Convert markdown bullet markers between * and -",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "icon": "icon.png",
   "publisher": "devyongsa",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/devyongsa/md-bullet-changer.git"
@@ -33,7 +34,7 @@
     ]
   },
   "scripts": {
-    "build:vsix": "node -e \"require('node:fs').mkdirSync('dist', { recursive: true })\" && vsce package --skip-license --allow-missing-repository --no-rewrite-relative-links --out dist",
+    "build:vsix": "node -e \"require('node:fs').mkdirSync('dist', { recursive: true })\" && vsce package --allow-missing-repository --no-rewrite-relative-links --out dist",
     "vscode:prepublish": "npm run compile",
     "compile": "tsc -p ./",
     "watch": "tsc -watch -p ./",

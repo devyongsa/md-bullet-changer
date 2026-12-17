@@ -5,7 +5,3 @@ dist/**
 out/test
 test
 package-lock.json
-README.md
-LICENSE
-LICENSE.md
-LICENSE.txt
